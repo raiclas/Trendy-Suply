@@ -1,0 +1,234 @@
+/*
+  Classic Vibe Store Stylesheet
+  A warm, vintage palette and traditional typography evoke
+  the charm of a bygone era while maintaining modern readability.
+*/
+
+/* Base styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Open Sans', sans-serif;
+  color: #3a2e25;
+  background-color: #fdf7f2;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: #5e4635;
+  margin-top: 0;
+}
+
+/* Utility classes */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Navigation */
+header {
+  background-color: #fffefc;
+  border-bottom: 1px solid #e5ded6;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #5e4635;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #8c6a4c;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 60vh;
+  background-image: url('https://source.unsplash.com/1600x900/?vintage,desk,writing');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  z-index: 1;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #e8e2de;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #8c6a4c;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #684e36;
+}
+
+/* Products */
+.products {
+  padding: 4rem 0;
+}
+
+.products h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.product-card {
+  background-color: #fffefc;
+  border: 1px solid #e5ded6;
+  border-radius: 6px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.product-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #8c6a4c;
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  color: #5e4635;
+}
+
+.buy-btn {
+  background-color: #5e4635;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.buy-btn:hover {
+  background-color: #3f2e21;
+}
+
+/* About */
+.about {
+  background-color: #f7f1ea;
+  padding: 3rem 0;
+}
+
+.about-container {
+  text-align: center;
+  max-width: 800px;
+}
+
+.about p {
+  font-size: 1rem;
+  color: #5e4635;
+}
+
+/* Contact */
+.contact {
+  padding: 3rem 0;
+}
+
+.contact-container {
+  text-align: center;
+  max-width: 600px;
+}
+
+.contact a {
+  color: #8c6a4c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: #fffefc;
+  border-top: 1px solid #e5ded6;
+  padding: 1rem 0;
+}
+
+.footer-container {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #5e4635;
+}
